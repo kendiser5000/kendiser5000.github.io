@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SNAKE — September 21st</title>
+<!-- No external dependencies: no webfonts, no audio files. All 8-bit
+     sound is synthesized live with WebAudio; every visible glyph —
+     world, outline, celebration, and the help strip — is blitted from
+     the built-in 5x7 pixel font in game.js. -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="arcade">
+    <canvas id="game"></canvas>
+  </div>
+  <canvas id="help" width="1050" height="84" role="img" aria-label="WASD or arrow keys to move, Space pauses, B toggles the bot, M mutes, R replays. Share a run via ?seed= plus the seed number shown under the score."></canvas>
+  <script src="game.js"></script>
+</body>
+</html>
