@@ -1,4 +1,4 @@
-# SikenderaliAshraf.com
+# SikenderAshraf.com
 Personal website/portfolio
 
 This repository holds my personal website. Please contact me if there is anything broken. Thanks! :smiley_cat:

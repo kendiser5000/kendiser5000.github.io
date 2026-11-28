@@ -61,3 +61,18 @@ canvas {
   image-rendering: pixelated;
   image-rendering: crisp-edges;
 }
+
+.home-link {
+  position: fixed;
+  top: 12px;
+  left: 14px;
+  z-index: 20;
+  font: 13px/1 Menlo, Consolas, "Courier New", monospace;
+  letter-spacing: 0.04em;
+  color: #8c8c8c;
+  text-decoration: none;
+}
+.home-link:hover,
+.home-link:focus-visible {
+  color: #fff;
+}

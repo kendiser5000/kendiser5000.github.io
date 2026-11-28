@@ -1,21 +1,4 @@
-$(document).ready(function(){
-
-$.getJSON("https://cpv2api.herokuapp.com/posts/published/j-w-v", function(resp){
-  if(resp.success){
-    for (var i = 0; i < resp.data.length; i++) {
-    $('.posts ul').append('<li><a target="_blank" href="' + resp.data[i].link +'">' + resp.data[i].title + ' <span> ' +resp.data[i].views+ ' views</span> </a></li>');
-    }
-  }
-});
-
-$.getJSON("https://cpv2api.herokuapp.com/pens/showcase/j-w-v", function(resp){
-  if(resp.success){
-    for (var i = 0; i < 5; i++) {
-    $('.pens ul').append('<li><a target="_blank" href="' + resp.data[i].link +'">' + resp.data[i].title + ' <span> ' +resp.data[i].views+ ' views</span> </a></li>');
-    }
-  }
-});
-
+var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 particlesJS("particles-js", {
   "particles": {
@@ -72,7 +55,7 @@ particlesJS("particles-js", {
       "width": 1
     },
     "move": {
-      "enable": true,
+      "enable": !reduceMotion,
       "speed": 6,
       "direction": "none",
       "random": false,
@@ -87,14 +70,14 @@ particlesJS("particles-js", {
     }
   },
   "interactivity": {
-    "detect_on": "canvas",
+    "detect_on": "window",
     "events": {
       "onhover": {
-        "enable": true,
+        "enable": !reduceMotion,
         "mode": "repulse"
       },
       "onclick": {
-        "enable": true,
+        "enable": !reduceMotion,
         "mode": "push"
       },
       "resize": true
@@ -126,6 +109,4 @@ particlesJS("particles-js", {
     }
   },
   "retina_detect": true
-});
-
 });
